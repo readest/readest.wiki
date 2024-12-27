@@ -40,3 +40,5 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - Most navigation can be done using either arrow keys or vim-style H/J/K/L keys
 - Common operations like search and zoom follow standard keyboard shortcuts across platforms
 - The sidebar can be quickly toggled with a single key (`S`) for more reading space
+
+Feel free to reach out if you have suggestions for additional shortcuts or improvements!
