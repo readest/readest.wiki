@@ -37,7 +37,7 @@ Contribute to the future of reading! Readest is an open-source project, and its 
 ### Customization
 - Use **Custom CSS** to style your books exactly how you like.
 - Adjust layouts, margins, fonts, and themes to match your preferences.
-- Explore [Custom CSS Guide](../Custom-CSS-for-Styling-Books) for detailed instructions.
+- Explore [Custom CSS Guide](./Custom-CSS-for-Styling-Books) for detailed instructions.
 
 ---
 
@@ -46,13 +46,13 @@ Contribute to the future of reading! Readest is an open-source project, and its 
 - Installing Readest
 - Importing and Managing Books
 - Using Annotations and Notes
-- Using [Keyboard Shortcuts](../Keyboard-Shortcuts-Reference-Guide)
+- Using [Keyboard Shortcuts](./Keyboard-Shortcuts-Reference-Guide)
 
 ---
 
 ## Advanced Guides
 
-- [Custom CSS for Styling Books](../Custom-CSS-for-Styling-Books)
+- [Custom CSS for Styling Books](./Custom-CSS-for-Styling-Books)
 - Split View for Multi-Book Reading
 - Syncing Across Devices
 
