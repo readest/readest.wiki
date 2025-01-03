@@ -3,6 +3,10 @@
 This is the official documentation hub for **Readest**, the open-source ebook reader designed to provide an immersive and customizable reading experience. Explore our guides, tips, and tools to make the most out of Readest on all supported platforms.
 
 ---
+## The Origin and Vision Behind the Readest Project
+The name “Readest” is derived from early modern English, where it served as the second-person singular present tense of “read” (e.g., “thou readest”). This archaic usage highlights a direct, intimate connection to the act of reading—one that resonates deeply with the vision of the Readest project.
+
+The project is built on the belief that reading is not just a solitary activity but a deeply immersive and transformative experience, allowing individuals to engage with ideas, stories, and knowledge on a profound level. Readest aims to honor this legacy by creating a modern reading experience that seamlessly blends technology with the intimacy of deep, thoughtful reading. Whether you are analyzing complex texts, immersing yourself in stories, or exploring new ideas, Readest aspires to be your companion in understanding, growth, and discovery.
 
 ## What is Readest?
 
