@@ -83,4 +83,4 @@ This command scans the codebase for untranslated strings and adds them to the `p
 
 3. Local Directory: Translation files are stored in `public/locales`. Ensure this directory is kept in sync when adding or modifying translations.
 
-4. Only translation keys in the format `_("KEY", options?={})` are recognized. For more details, refer to the [config file](https://github.com/readest/readest/blob/main/apps/readest-app/i18next-scanner.config.js) for `i18next-scanner`.
+4. Only translation keys in the format `_('KEY', options?={})` are recognized. For more details, refer to the [config file](https://github.com/readest/readest/blob/main/apps/readest-app/i18next-scanner.config.js) for `i18next-scanner`.
