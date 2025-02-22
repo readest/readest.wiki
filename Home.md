@@ -27,6 +27,8 @@ Readest works on:
 - **Windows**
 - **macOS**
 - **Linux**
+- **Android**
+- **iOS/iPadOS**
 - **Web**
 
 Visit the [official download page](https://readest.com) to get started.
