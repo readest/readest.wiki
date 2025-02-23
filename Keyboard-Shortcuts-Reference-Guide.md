@@ -10,9 +10,12 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Toggle Search Bar**: <kbd>Ctrl+F</kbd> / <kbd>Cmd+F</kbd>
 
 ### Movement and Navigation
-- **Go Left**: <kbd>←</kbd> / <kbd>PageUp</kbd> / <kbd>H</kbd>
-- **Go Right**: <kbd>→</kbd> / <kbd>PageDown</kbd> / <kbd>L</kbd>
-- **Go Next**: <kbd>↓</kbd> / <kbd>J</kbd>
+- **Go Left**: <kbd>←</kbd> / <kbd>PageUp</kbd> / <kbd>h</kbd>
+- **Go Right**: <kbd>→</kbd> / <kbd>PageDown</kbd> / <kbd>l</kbd>
+- **Go Next**: <kbd>↓</kbd> / <kbd>j</kbd>
+- **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
+- **Go Half Page Next**: <kbd>Shift+↓</kbd> / <kbd>d</kbd>
+- **Go Half Page Previous**: <kbd>Shift+↑</kbd> / <kbd>u</kbd>
 - **Go Previous**: <kbd>↑</kbd> / <kbd>K</kbd>
 - **Go Back**: <kbd>Shift+←</kbd> / <kbd>Shift+H</kbd>
 - **Go Forward**: <kbd>Shift+→</kbd> / <kbd>Shift+L</kbd>
