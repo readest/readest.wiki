@@ -5,9 +5,9 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 
 ### Sidebar and Panel Controls
 - **Switch Sidebar**: <kbd>Ctrl+Tab</kbd> / <kbd>Alt+Tab</kbd> / <kbd>Option+Tab</kbd>
-- **Toggle Sidebar**: <kbd>S</kbd>
-- **Toggle Notebook**: <kbd>N</kbd>
-- **Toggle Search Bar**: <kbd>Ctrl+F</kbd> / <kbd>Cmd+F</kbd>
+- **Toggle Sidebar**: <kbd>s</kbd>
+- **Toggle Notebook**: <kbd>n</kbd>
+- **Toggle Search Bar**: <kbd>Ctrl+f</kbd> / <kbd>Cmd+f</kbd>
 
 ### Movement and Navigation
 - **Go Left**: <kbd>←</kbd> / <kbd>PageUp</kbd> / <kbd>h</kbd>
@@ -16,9 +16,9 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
 - **Go Half Page Next**: <kbd>Shift+↓</kbd> / <kbd>d</kbd>
 - **Go Half Page Previous**: <kbd>Shift+↑</kbd> / <kbd>u</kbd>
-- **Go Previous**: <kbd>↑</kbd> / <kbd>K</kbd>
-- **Go Back**: <kbd>Shift+←</kbd> / <kbd>Shift+H</kbd>
-- **Go Forward**: <kbd>Shift+→</kbd> / <kbd>Shift+L</kbd>
+- **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
+- **Go Back**: <kbd>Shift+←</kbd> / <kbd>Shift+h</kbd>
+- **Go Forward**: <kbd>Shift+→</kbd> / <kbd>Shift+l</kbd>
 
 ## View Controls
 
@@ -28,19 +28,19 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Reset Zoom**: <kbd>Ctrl+0</kbd> / <kbd>Cmd+0</kbd>
 
 ### Display Settings
-- **Toggle Scroll Mode**: <kbd>Shift+J</kbd>
-- **Open Font/Layout Settings**: <kbd>Shift+F</kbd>
+- **Toggle Scroll Mode**: <kbd>Shift+j</kbd>
+- **Open Font/Layout Settings**: <kbd>Shift+f</kbd>
 
 ## Application Controls
-- **Reload Page**: <kbd>Shift+R</kbd>
-- **Quit Application**: <kbd>Ctrl+Q</kbd> / <kbd>Cmd+Q</kbd>
+- **Reload Page**: <kbd>Shift+r</kbd>
+- **Quit Application**: <kbd>Ctrl+q</kbd> / <kbd>Cmd+q</kbd>
 
 ## Notes
 - On macOS, use <kbd>Cmd</kbd> instead of <kbd>Ctrl</kbd> where applicable
 - Arrow keys can be used as shown with the arrow symbols (<kbd>←</kbd>, <kbd>→</kbd>, <kbd>↑</kbd>, <kbd>↓</kbd>) or written as <kbd>ArrowLeft</kbd>, <kbd>ArrowRight</kbd>, <kbd>ArrowUp</kbd>, <kbd>ArrowDown</kbd>
 
 ## Tips
-- Most navigation can be done using either arrow keys or vim-style <kbd>H</kbd>/<kbd>J</kbd>/<kbd>K</kbd>/<kbd>L</kbd> keys
+- Most navigation can be done using either arrow keys or vim-style <kbd>h</kbd>/<kbd>j</kbd>/<kbd>k</kbd>/<kbd>l</kbd> keys
 - Common operations like search and zoom follow standard keyboard shortcuts across platforms
-- The sidebar can be quickly toggled with a single key (<kbd>S</kbd>) for more reading space
+- The sidebar can be quickly toggled with a single key (<kbd>s</kbd>) for more reading space
 - Feel free to reach out if you have suggestions for additional shortcuts or improvements!
