@@ -90,4 +90,55 @@ CREATE POLICY delete_book_notes ON public.book_notes
   FOR DELETE to authenticated USING ((select auth.uid()) = user_id);
 ```
 
+```
+-- Create the `files` table
+create table public.files (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users (id) on delete cascade,
+  book_hash text,
+  file_key text not null,
+  file_size bigint not null, -- File size in bytes
+  created_at timestamp with time zone default now(),
+  deleted_at timestamp with time zone
+);
+
+-- Add an index for efficient querying by user_id and deleted_at
+create index idx_files_user_id_deleted_at
+on public.files (user_id, deleted_at);
+
+create index idx_files_file_key
+on public.files (file_key);
+
+create index idx_files_file_key_deleted_at
+on public.files (file_key, deleted_at);
+
+-- Enable RLS on the `files` table
+alter table public.files enable row level security;
+
+create policy "Users can view their own active files"
+on public.files
+for select
+using (
+  auth.uid() = user_id and deleted_at is null
+);
+
+
+create policy "Users can soft-delete their own files"
+on public.files
+for update
+using (
+  auth.uid() = user_id
+)
+with check (
+  deleted_at is null or deleted_at > now()
+);
+
+create policy "Users can delete their own files permanently"
+on public.files
+for delete
+using (
+  auth.uid() = user_id
+);
+```
+
 This schema supports all core functionalities of the Readest Sync API, enabling efficient, scalable synchronization for users across devices. For any modifications or suggestions, feel free to contribute to this page.
