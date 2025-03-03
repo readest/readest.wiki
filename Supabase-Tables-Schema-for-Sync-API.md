@@ -90,7 +90,7 @@ CREATE POLICY delete_book_notes ON public.book_notes
   FOR DELETE to authenticated USING ((select auth.uid()) = user_id);
 ```
 
-```
+```sql
 -- Create the `files` table
 create table public.files (
   id uuid primary key default gen_random_uuid(),
