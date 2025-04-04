@@ -1,21 +1,24 @@
 This page outlines the database schema used in the Readest Sync API to store and manage user data, including synchronization of reading progress, bookmarks, notes, and preferences across devices.
 
 ```sql
-CREATE TABLE public.books (
-  user_id UUID REFERENCES auth.users (id) ON DELETE CASCADE,
-  book_hash TEXT NOT NULL,
-  format TEXT,  -- 'EPUB' | 'PDF' | 'MOBI' | 'CBZ' | 'FB2' | 'FBZ'
-  title TEXT,
-  author TEXT,
-  "group" TEXT,
-  tags TEXT[],
-  
-  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  deleted_at TIMESTAMP WITH TIME ZONE NULL,
-  
-  PRIMARY KEY (user_id, book_hash)
-);
+create table public.books (
+  user_id uuid not null,
+  book_hash text not null,
+  format text null, -- 'EPUB' | 'PDF' | 'MOBI' | 'CBZ' | 'FB2' | 'FBZ'
+  title text null,
+  author text null,
+  "group" text null,
+  tags text[] null,
+  created_at timestamp with time zone null default now(),
+  updated_at timestamp with time zone null default now(),
+  deleted_at timestamp with time zone null,
+  uploaded_at timestamp with time zone null,
+  progress integer[] null,
+  group_id text null,
+  group_name text null,
+  constraint books_pkey primary key (user_id, book_hash),
+  constraint books_user_id_fkey foreign KEY (user_id) references auth.users (id) on delete CASCADE
+) TABLESPACE pg_default;
 
 ALTER TABLE public.books ENABLE ROW LEVEL SECURITY;
 
@@ -30,21 +33,19 @@ CREATE POLICY delete_books ON public.books
 ```
 
 ```sql
-CREATE TABLE public.book_configs (
-  user_id UUID REFERENCES auth.users (id) ON DELETE CASCADE,
-  book_hash TEXT NOT NULL,
-  
-  location TEXT,
-  progress JSONB,
-  search_config JSONB,
-  view_settings JSONB,
-  
-  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  deleted_at TIMESTAMP WITH TIME ZONE NULL,
-  
-  PRIMARY KEY (user_id, book_hash)
-);
+create table public.book_configs (
+  user_id uuid not null,
+  book_hash text not null,
+  location text null,
+  progress jsonb null,
+  search_config jsonb null,
+  view_settings jsonb null,
+  created_at timestamp with time zone null default now(),
+  updated_at timestamp with time zone null default now(),
+  deleted_at timestamp with time zone null,
+  constraint book_configs_pkey primary key (user_id, book_hash),
+  constraint book_configs_user_id_fkey foreign KEY (user_id) references auth.users (id) on delete CASCADE
+) TABLESPACE pg_default;
 
 ALTER TABLE public.book_configs ENABLE ROW LEVEL SECURITY;
 
@@ -59,24 +60,22 @@ CREATE POLICY delete_book_configs ON public.book_configs
 ```
 
 ```sql
-CREATE TABLE public.book_notes (
-  user_id UUID REFERENCES auth.users (id) ON DELETE CASCADE,
-  book_hash TEXT NOT NULL,
-  id TEXT NOT NULL,
-  
-  type TEXT,  -- 'bookmark' | 'annotation' | 'excerpt'
-  cfi TEXT,
-  text TEXT,
-  style TEXT, -- 'highlight', 'underline', 'squiggly'
-  color TEXT, -- 'red', 'yellow', 'green', 'blue', 'violet'
-  note TEXT,
-  
-  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
-  deleted_at TIMESTAMP WITH TIME ZONE NULL,
-  
-  PRIMARY KEY (user_id, book_hash, id)
-);
+create table public.book_notes (
+  user_id uuid not null,
+  book_hash text not null,
+  id text not null,
+  type text null,
+  cfi text null,
+  text text null,
+  style text null,
+  color text null,
+  note text null,
+  created_at timestamp with time zone null default now(),
+  updated_at timestamp with time zone null default now(),
+  deleted_at timestamp with time zone null,
+  constraint book_notes_pkey primary key (user_id, book_hash, id),
+  constraint book_notes_user_id_fkey foreign KEY (user_id) references auth.users (id) on delete CASCADE
+) TABLESPACE pg_default;
 
 ALTER TABLE public.book_notes ENABLE ROW LEVEL SECURITY;
 
@@ -93,14 +92,17 @@ CREATE POLICY delete_book_notes ON public.book_notes
 ```sql
 -- Create the `files` table
 create table public.files (
-  id uuid primary key default gen_random_uuid(),
-  user_id uuid not null references auth.users (id) on delete cascade,
-  book_hash text,
+  id uuid not null default gen_random_uuid (),
+  user_id uuid not null,
+  book_hash text null,
   file_key text not null,
-  file_size bigint not null, -- File size in bytes
-  created_at timestamp with time zone default now(),
-  deleted_at timestamp with time zone
-);
+  file_size bigint not null,
+  created_at timestamp with time zone null default now(),
+  deleted_at timestamp with time zone null,
+  constraint files_pkey primary key (id),
+  constraint files_file_key_key unique (file_key),
+  constraint files_user_id_fkey foreign KEY (user_id) references auth.users (id) on delete CASCADE
+) TABLESPACE pg_default;
 
 -- Add an index for efficient querying by user_id and deleted_at
 create index idx_files_user_id_deleted_at
