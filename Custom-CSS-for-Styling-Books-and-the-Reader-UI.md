@@ -4,9 +4,7 @@ Welcome to the **Readest Custom CSS** guide! This page explains how to use custo
 
 ## What Is Custom CSS?
 
-Readest provides two types of custom CSS:
-
-Custom CSS allows you to define your own styles for books displayed in Readest. By applying CSS rules, you can control how text, images, and other elements in your books are rendered.
+Custom CSS allows you to define your own styles for books displayed in Readest. By applying CSS rules, you can control how text, images, and other elements in your books are rendered. Readest provides two types of custom CSS:
 
 1. **Custom Content Style**: Styles applied to the content of books themselves (text, images, etc.).
 
