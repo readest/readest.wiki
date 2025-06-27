@@ -4,7 +4,13 @@ Welcome to the **Readest Custom CSS** guide! This page explains how to use custo
 
 ## What Is Custom CSS?
 
+Readest provides two types of custom CSS:
+
 Custom CSS allows you to define your own styles for books displayed in Readest. By applying CSS rules, you can control how text, images, and other elements in your books are rendered.
+
+1. **Custom Content Style**: Styles applied to the content of books themselves (text, images, etc.).
+
+2. **Custom Reader UI Style**: Styles applied to the reading interface, such as toolbars, menus, and progress bars.
 
 ### Use Cases
 - **Font Customization**: Change the font-family, size, or color.
@@ -18,7 +24,7 @@ Custom CSS allows you to define your own styles for books displayed in Readest. 
 
 1. **Locate the Custom CSS Settings**:
    - Open the Readest app.
-   - Navigate to **Reader > Menu > Font & Layout > Misc > Custom CSS**.
+   - Navigate to **Reader > Menu > Font & Layout > Custom > Custom CSS**.
 
 2. **Write or Paste CSS Code**:
    - Add your CSS rules in the provided editor.
@@ -113,6 +119,39 @@ This increases the base font size, making the text easier to read for users with
 
 ---
 
+### 7. Add Background Image
+
+```css
+:root {
+  --paper-opacity: 0.4;
+  --paper-blend-mode: multiply;
+}
+
+* {
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://raw.githubusercontent.com/3-ark/obsidian-css-snippets/refs/heads/main/paper.png') repeat;
+  /* You can change this image to anyone you want */
+  background-size: auto;
+  background-attachment: fixed;
+  opacity: var(--paper-opacity);
+  pointer-events: none;
+  z-index: 999999; /* Ensure it is on top of everything */
+  mix-blend-mode: var(--paper-blend-mode);
+}
+```
+
+This overlays a paper texture background on top of the entire page to create a subtle, textured reading surface, while letting your existing content show through.
+
+
 ## Tips for Writing CSS
 
 - **Test Incrementally**: Apply changes one at a time to see the effects.
@@ -128,6 +167,6 @@ If you want to reset your custom CSS:
 2. Clear all code in the editor.
 ---
 
-Note that by default the custom CSS settings are saved to global settings which apply to all books. You can uncheck the `Global Seettings` option in the settings dialog. 
+Note that by default the custom CSS settings are saved to global settings which apply to all books. You can uncheck the `Global Settings` option in the settings dialog. 
 
 By using custom CSS, you can make Readest truly yours. Enjoy personalizing your reading experience! If you have any questions or need more examples, feel free to contribute to this wiki or contact the community.
