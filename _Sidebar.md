@@ -1,5 +1,5 @@
 # Tips and Tricks
-* [Custom CSS for Styling Books](https://github.com/readest/readest/wiki/Custom-CSS-for-Styling-Books)
+* [Custom CSS for Styling Books](https://github.com/readest/readest/wiki/Custom-CSS-for-Styling-Books-and-the-Reader-UI)
 * [Keyboard Shortcuts](https://github.com/readest/readest/wiki/Keyboard-Shortcuts-Reference-Guide)
 
 
