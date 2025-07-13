@@ -117,6 +117,14 @@ on public.files (file_key, deleted_at);
 -- Enable RLS on the `files` table
 alter table public.files enable row level security;
 
+create policy "Users can insert their own files"
+on public.files
+for insert
+with check (
+  auth.uid() = user_id
+);
+
+
 create policy "Users can view their own active files"
 on public.files
 for select
