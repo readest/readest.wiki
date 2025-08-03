@@ -153,7 +153,7 @@ using (
 
 This schema supports all core functionalities of the Readest Sync API, enabling efficient, scalable synchronization for users across devices. For any modifications or suggestions, feel free to contribute to this page.
 
-** Self-host the Readest Sync API
+## Self-host the Readest Sync API
 If you’d like to run your own sync service instead of using the default Readest servers, you can self‑host by setting up a [Supabase](https://supabase.com/) instance with the same table schema used by Readest.
 
 Once your Supabase instance is ready, configure the following environment variables in your .env.local file (see [example here](https://github.com/readest/readest/blob/main/apps/readest-app/.env.local.example#L4-L11)):
