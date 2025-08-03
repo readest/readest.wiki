@@ -152,3 +152,28 @@ using (
 ```
 
 This schema supports all core functionalities of the Readest Sync API, enabling efficient, scalable synchronization for users across devices. For any modifications or suggestions, feel free to contribute to this page.
+
+** Self-host the Readest Sync API
+If you’d like to run your own sync service instead of using the default Readest servers, you can self‑host by setting up a [Supabase](https://supabase.com/) instance with the same table schema used by Readest.
+
+Once your Supabase instance is ready, configure the following environment variables in your .env.local file (see [example here](https://github.com/readest/readest/blob/main/apps/readest-app/.env.local.example#L4-L11)):
+
+
+```env
+# Supabase project URL
+NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
+
+# Supabase anonymous public key
+NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+
+# Optional: Fixed quota for each account (in bytes)
+NEXT_PUBLIC_STORAGE_FIXED_QUOTA=1073741824 # 1GB, change as needed
+
+# Base URL of your self‑hosted Sync API
+NEXT_PUBLIC_API_BASE_URL=https://your-api-base-url.com
+
+# Supabase admin key (used by the API backend)
+SUPABASE_ADMIN_KEY=YOUR_SUPABASE_ADMIN_KEY
+```
+
+Once set, your Readest app will use your own Supabase + API endpoint for syncing books, progress, and notes across devices.
