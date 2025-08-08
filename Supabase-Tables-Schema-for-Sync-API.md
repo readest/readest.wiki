@@ -6,6 +6,7 @@ create table public.books (
   book_hash text not null,
   format text null, -- 'EPUB' | 'PDF' | 'MOBI' | 'CBZ' | 'FB2' | 'FBZ'
   title text null,
+  source_title text null,
   author text null,
   "group" text null,
   tags text[] null,
@@ -16,6 +17,7 @@ create table public.books (
   progress integer[] null,
   group_id text null,
   group_name text null,
+  metadata json null,
   constraint books_pkey primary key (user_id, book_hash),
   constraint books_user_id_fkey foreign KEY (user_id) references auth.users (id) on delete CASCADE
 ) TABLESPACE pg_default;
