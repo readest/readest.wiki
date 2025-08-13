@@ -39,10 +39,14 @@ Tip: You can enable both options at the same time—they don’t conflict.
 3. Save/apply the settings.
 4. Confirm KOReader Sync Settings shows “Sync Server Connected”.
 
+
 ### Step 2 — Sync on your KOReader device
 1. On KOReader, open Progress Sync (from the tools menu).
 2. Log in with the same server URL and same user credentials.
 3. Trigger a Push or Pull to confirm progress sync works.
+
+<img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/de0d8d1b-930d-4556-b5d7-e34b97d4a08b" />
+<img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/0150aeb0-aa50-4b13-a8e5-b030b572b04c" />
 
 Note: Option 1 is limited to progress because the official KOReader Sync Server only supports progress syncing.
 
@@ -67,6 +71,8 @@ Note: Option 1 is limited to progress because the official KOReader Sync Server 
 2. Trigger Push or Pull to verify the connection.
 3. Once confirmed, you can toggle Auto Sync.
 
+<img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/bc82fc55-5e73-422d-bf59-54bcfcc3bec8" />
+<img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/fcb823fe-3665-481a-a65e-3fbddcade0e1" />
 
 
 ***
