@@ -9,9 +9,6 @@ This page explains the two ways to keep Readest and KOReader in sync, what each 
 * Reading progress ✅ (supported by both methods)
 * Notes & files ⏳ planned (via Option 2 in future updates)
 
-Tip: You can enable both options at the same time—they don’t conflict.
-
-
 ***
 
 
@@ -23,6 +20,8 @@ Tip: You can enable both options at the same time—they don’t conflict.
 * Option 2 — KOReader ↔ Readest Sync Server (progress now; notes/files later)
   * Requires installing the Readest KOReader plugin
   * Best for users who want more than progress sync going forward
+
+Tip: You can enable both options at the same time—they don’t conflict.
 
 ***
 
