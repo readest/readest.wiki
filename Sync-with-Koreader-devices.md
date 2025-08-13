@@ -36,8 +36,7 @@ Tip: You can enable both options at the same time—they don’t conflict.
 ### Step 1 — Connect from Readest
 1. In Readest, go to Settings → KOReader Sync.
 2. Enter the same KOReader Sync Server URL and credentials you use on your KOReader device.
-3. Save/apply the settings.
-4. Confirm KOReader Sync Settings shows “Sync Server Connected”.
+3. Click the Connect button and confirm KOReader Sync Settings shows “Sync Server Connected”.
 
 
 ### Step 2 — Sync on your KOReader device
@@ -48,7 +47,9 @@ Tip: You can enable both options at the same time—they don’t conflict.
 <img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/de0d8d1b-930d-4556-b5d7-e34b97d4a08b" />
 <img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/0150aeb0-aa50-4b13-a8e5-b030b572b04c" />
 
-Note: Option 1 is limited to progress because the official KOReader Sync Server only supports progress syncing.
+Note:
+* Option 1 is limited to progress because the official KOReader Sync Server only supports progress syncing.
+* Matching with filename-based checksum might not work if the filenames on Koreader devices are not titles of the books.
 
 
 ***
