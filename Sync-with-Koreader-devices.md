@@ -50,6 +50,7 @@ Tip: You can enable both options at the same time—they don’t conflict.
 Note:
 * Option 1 is limited to progress because the official KOReader Sync Server only supports progress syncing.
 * Matching with filename-based checksum might not work if the filenames on Koreader devices are not titles of the books.
+* At the moment, you can’t use a local network IP address for custom KOReader Sync Server (e.g., starting with 192.168.*); Readest requires a publicly accessible server for syncing.
 
 
 ***
