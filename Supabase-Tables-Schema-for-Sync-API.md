@@ -39,6 +39,7 @@ create table public.book_configs (
   user_id uuid not null,
   book_hash text not null,
   location text null,
+  xpointer text null,
   progress jsonb null,
   search_config jsonb null,
   view_settings jsonb null,
