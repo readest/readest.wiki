@@ -60,7 +60,7 @@ Note:
 
 ### Prerequisites
 * Readest 0.9.71+
-* KOReader (recent build recommended)
+* KOReader (the latest stable KOReader release (2025.04) recommended)
 * Readest KOReader Plugin installed on KOReader
 * Download: [Readest KOReader Plugin v0.9.71](https://github.com/readest/readest/releases/download/v0.9.71/Readest-0.9.71-2.koplugin.zip)
 
