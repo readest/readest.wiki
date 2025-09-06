@@ -1,4 +1,4 @@
-# Sync Readest ↔ KOReader (Readest 0.9.76)
+# Sync with Koreader devices with Readest 0.9.78
 
 This page explains the two ways to keep Readest and KOReader in sync, what each method supports, and how to set them up step‑by‑step.
 
@@ -67,10 +67,10 @@ If you are using a different implementation, please ensure it follows the same A
 ## Option 2: KOReader ↔ Readest Sync Server (progress now; notes/files later)
 
 ### Prerequisites
-* Readest (version 0.9.76 or newer)
+* Readest (version 0.9.78 or newer)
 * KOReader (recommended: latest stable release, version 2025.04 or newer)
 * Readest KOReader Plugin installed on KOReader
-* Download: [Readest KOReader Plugin v0.9.76](https://github.com/readest/readest/releases/download/v0.9.76/Readest-0.9.76-1.koplugin.zip)
+* Download: [Readest KOReader Plugin v0.9.78](https://github.com/readest/readest/releases/download/v0.9.78/Readest-0.9.78-1.koplugin.zip)
 
 ### Step 1 — Sign in everywhere
 1. Readest: Sign in with your Readest account.
@@ -120,4 +120,4 @@ If you are using a different implementation, please ensure it follows the same A
 * No. You can keep both enabled.
 
 ### Q: What versions are required?
-Readest 0.9.76+ and the Readest KOReader Plugin v0.9.76 (or newer) for Option 2.
+Readest 0.9.78+ and the Readest KOReader Plugin v0.9.78 (or newer) for Option 2.
