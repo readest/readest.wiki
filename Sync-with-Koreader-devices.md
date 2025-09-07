@@ -29,12 +29,12 @@ Tip: You can enable both options at the same time—they don’t conflict.
 ## Option 1: Readest ↔ KOReader Sync Server (progress only)
 
 ### Prerequisites
-* Readest 0.9.71+
+* Readest 0.9.78+
 * A KOReader Sync Server account
 
 
 ### Step 1 — Connect from Readest
-1. In Readest, go to Settings → KOReader Sync.
+1. In Readest, open the book you want to sync → go to the Book Menu in the Table of Contents → KOReader Sync.
 2. Enter the same KOReader Sync Server URL and credentials you use on your KOReader device.
 3. Click the Connect button and confirm KOReader Sync Settings shows “Sync Server Connected”.
 
