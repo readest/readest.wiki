@@ -44,7 +44,7 @@ Tip: You can enable both options at the same time—they don’t conflict.
 1. On KOReader, open Progress Sync (from the tools menu).
 2. Log in with the same server URL and same user credentials.
 3. Select 'Document matching method' to 'Binary'.
-3. Trigger a Push or Pull to confirm progress sync works.
+4. Trigger a Push or Pull to confirm progress sync works.
 
 <img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/de0d8d1b-930d-4556-b5d7-e34b97d4a08b" />
 <img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/0150aeb0-aa50-4b13-a8e5-b030b572b04c" />
