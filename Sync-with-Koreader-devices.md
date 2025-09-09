@@ -37,11 +37,13 @@ Tip: You can enable both options at the same time—they don’t conflict.
 1. In Readest, open the book you want to sync → go to the Book Menu in the Table of Contents → KOReader Sync.
 2. Enter the same KOReader Sync Server URL and credentials you use on your KOReader device.
 3. Click the Connect button and confirm KOReader Sync Settings shows “Sync Server Connected”.
+4. Select 'Checksum Method'/'Document Matching Method' to 'File Content'.
 
 
 ### Step 2 — Sync on your KOReader device
 1. On KOReader, open Progress Sync (from the tools menu).
 2. Log in with the same server URL and same user credentials.
+3. Select 'Document matching method' to 'Binary'.
 3. Trigger a Push or Pull to confirm progress sync works.
 
 <img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/de0d8d1b-930d-4556-b5d7-e34b97d4a08b" />
