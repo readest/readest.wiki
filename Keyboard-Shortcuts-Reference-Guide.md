@@ -8,6 +8,7 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Toggle Sidebar**: <kbd>s</kbd>
 - **Toggle Notebook**: <kbd>n</kbd>
 - **Toggle Search Bar**: <kbd>Ctrl+f</kbd> / <kbd>Cmd+f</kbd>
+- **Toggle Bookmark**: <kbd>Ctrl+d</kbd> / <kbd>Cmd+d</kbd>
 
 ### Movement and Navigation
 - **Go Left**: <kbd>←</kbd> / <kbd>PageUp</kbd> / <kbd>h</kbd>
@@ -17,8 +18,8 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Go Half Page Next (only in scrolled mode)**: <kbd>Shift+↓</kbd> / <kbd>d</kbd>
 - **Go Half Page Previous (only in scrolled mode)**: <kbd>Shift+↑</kbd> / <kbd>u</kbd>
 - **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
-- **Go Back**: <kbd>Shift+←</kbd> / <kbd>Shift+h</kbd>
-- **Go Forward**: <kbd>Shift+→</kbd> / <kbd>Shift+l</kbd>
+- **Go Back**: <kbd>Alt+←</kbd> / <kbd>Shift+←</kbd> / <kbd>Shift+h</kbd>
+- **Go Forward**: <kbd>Alt+→</kbd> / <kbd>Shift+→</kbd> / <kbd>Shift+l</kbd>
 
 ## View Controls
 
@@ -29,10 +30,11 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 
 ### Display Settings
 - **Toggle Scroll Mode**: <kbd>Shift+j</kbd>
-- **Open Font/Layout Settings**: <kbd>Shift+f</kbd>
+- **Open Font/Layout Settings**: <kbd>Shift+f</kbd> / <kbd>Ctrl+,</kbd> / <kbd>Cmd+,</kbd>
 
 ## Application Controls
 - **Reload Page**: <kbd>Shift+r</kbd>
+- **Close Window**:  <kbd>Ctrl+w</kbd> / <kbd>Cmd+w</kbd>
 - **Quit Application**: <kbd>Ctrl+q</kbd> / <kbd>Cmd+q</kbd>
 
 ## Notes
