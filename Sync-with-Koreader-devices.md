@@ -1,4 +1,4 @@
-# Sync with Koreader devices with Readest 0.9.82
+# Sync with Koreader devices with Readest 0.9.86
 
 This page explains the two ways to keep Readest and KOReader in sync, what each method supports, and how to set them up step‑by‑step.
 
@@ -18,7 +18,7 @@ This page explains the two ways to keep Readest and KOReader in sync, what each 
   * No extra plugins needed
   * Uses KOReader’s official Sync Server
 * Option 2 — KOReader ↔ Readest Sync Server (progress now; notes/files later)
-  * Requires installing the Readest KOReader plugin
+  * Requires installing the Readest Sync KOReader plugin
   * Best for users who want more than progress sync going forward
 
 Tip: You can enable both options at the same time—they don’t conflict.
@@ -29,7 +29,7 @@ Tip: You can enable both options at the same time—they don’t conflict.
 ## Option 1: Readest ↔ KOReader Sync Server (progress only)
 
 ### Prerequisites
-* Readest 0.9.82+
+* Readest 0.9.86+
 * A KOReader Sync Server account
 
 
@@ -69,10 +69,10 @@ If you are using a different implementation, please ensure it follows the same A
 ## Option 2: KOReader ↔ Readest Sync Server (progress now; notes/files later)
 
 ### Prerequisites
-* Readest (version 0.9.82 or newer)
+* Readest (version 0.9.86 or newer)
 * KOReader (recommended: latest stable release, version 2025.04 or newer)
-* Readest KOReader Plugin installed on KOReader
-* Download: [Readest KOReader Plugin v0.9.82](https://github.com/readest/readest/releases/download/v0.9.82/Readest-0.9.82-1.koplugin.zip)
+* Readest Sync KOReader Plugin installed on KOReader
+* Download: [Readest Sync KOReader Plugin v0.9.86](https://github.com/readest/readest/releases/download/v0.9.86/Readest-0.9.86-1.koplugin.zip)
 
 ### Step 1 — Sign in everywhere
 1. Readest: Sign in with your Readest account.
@@ -99,7 +99,7 @@ If you are using a different implementation, please ensure it follows the same A
 ### Manual Push/Pull fails (Option 2).
 * Ensure the Readest KOReader Plugin is installed and you’re signed into the same Readest account on both devices.
 * Verify time and timezone are correct on both devices (large clock drift can cause token or TLS issues).
-* Update to Readest 0.9.82+ and the latest plugin build.
+* Update to Readest 0.9.86+ and the latest plugin build.
 
 ### Progress doesn’t match after syncing.
 * Try Pull on the device that’s behind, then Push from the device with the latest progress.
@@ -122,4 +122,4 @@ If you are using a different implementation, please ensure it follows the same A
 * No. You can keep both enabled.
 
 ### Q: What versions are required?
-Readest 0.9.82+ and the Readest KOReader Plugin v0.9.82 (or newer) for Option 2.
+Readest 0.9.86+ and the Readest Sync KOReader Plugin v0.9.86 (or newer) for Option 2.
