@@ -4,6 +4,7 @@ This page outlines the database schema used in the Readest Sync API to store and
 create table public.books (
   user_id uuid not null,
   book_hash text not null,
+  meta_hash text null,
   format text null, -- 'EPUB' | 'PDF' | 'MOBI' | 'CBZ' | 'FB2' | 'FBZ'
   title text null,
   source_title text null,
@@ -38,6 +39,7 @@ CREATE POLICY delete_books ON public.books
 create table public.book_configs (
   user_id uuid not null,
   book_hash text not null,
+  meta_hash text null,
   location text null,
   xpointer text null,
   progress jsonb null,
@@ -66,6 +68,7 @@ CREATE POLICY delete_book_configs ON public.book_configs
 create table public.book_notes (
   user_id uuid not null,
   book_hash text not null,
+  meta_hash text null,
   id text not null,
   type text null,
   cfi text null,
