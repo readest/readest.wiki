@@ -1,4 +1,4 @@
-# Sync with Koreader devices with Readest 0.9.86
+# Sync with Koreader devices with Readest 0.9.86+
 
 This page explains the two ways to keep Readest and KOReader in sync, what each method supports, and how to set them up step‑by‑step.
 
