@@ -17,7 +17,8 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
 - **Go Half Page Next (only in scrolled mode)**: <kbd>Shift+↓</kbd> / <kbd>d</kbd>
 - **Go Half Page Previous (only in scrolled mode)**: <kbd>Shift+↑</kbd> / <kbd>u</kbd>
-- **Go Previous**: <kbd>↑</kbd> / <kbd>k</kbd>
+- **Go Previous Section**: <kbd>Alt+↑</kbd> / <kbd>Opt+↑</kbd>
+- **Go Next Section**: <kbd>Alt+↓</kbd> / <kbd>Opt+↓</kbd>
 - **Go Back**: <kbd>Alt+←</kbd> / <kbd>Shift+←</kbd> / <kbd>Shift+h</kbd>
 - **Go Forward**: <kbd>Alt+→</kbd> / <kbd>Shift+→</kbd> / <kbd>Shift+l</kbd>
 
