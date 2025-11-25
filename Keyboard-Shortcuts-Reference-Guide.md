@@ -10,6 +10,16 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Toggle Search Bar**: <kbd>Ctrl+f</kbd> / <kbd>Cmd+f</kbd>
 - **Toggle Bookmark**: <kbd>Ctrl+d</kbd> / <kbd>Cmd+d</kbd>
 
+### Annotation Tools
+- **Copy Selection**: <kbd>Ctrl+c</kbd> / <kbd>Cmd+c</kbd>
+- **Highlight Selection**: <kbd>Ctrl+h</kbd> / <kbd>Cmd+h</kbd>
+- **Underline Selection**: <kbd>Ctrl+u</kbd> / <kbd>Cmd+u</kbd>
+- **Search Selection**: <kbd>Ctrl+f</kbd> / <kbd>Cmd+f</kbd>
+- **Dictionary Lookup**: <kbd>Ctrl+d</kbd> / <kbd>Cmd+d</kbd>
+- **Wikipedia Lookup**: <kbd>Ctrl+w</kbd> / <kbd>Cmd+w</kbd>
+- **Translate Selection**: <kbd>Ctrl+t</kbd> / <kbd>Cmd+t</kbd>
+- **Read Aloud Selection**: <kbd>Ctrl+r</kbd> / <kbd>Cmd+r</kbd>
+
 ### Movement and Navigation
 - **Go Left**: <kbd>←</kbd> / <kbd>PageUp</kbd> / <kbd>h</kbd>
 - **Go Right**: <kbd>→</kbd> / <kbd>PageDown</kbd> / <kbd>l</kbd>
