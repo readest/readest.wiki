@@ -1,5 +1,3 @@
-# Verifying Readest Release Files
-
 This guide explains how to verify the authenticity and integrity of Readest installer packages using cryptographic signatures.
 
 ## Why Verify?
