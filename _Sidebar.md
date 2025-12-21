@@ -2,6 +2,7 @@
 * [Custom CSS for Styling Books](https://github.com/readest/readest/wiki/Custom-CSS-for-Styling-Books-and-the-Reader-UI)
 * [Keyboard Shortcuts](https://github.com/readest/readest/wiki/Keyboard-Shortcuts-Reference-Guide)
 * [Sync with Koreader Devices](https://github.com/readest/readest/wiki/Sync-with-Koreader-devices)
+* [Verifying Release Files](https://github.com/readest/readest/wiki/Verifying-Readest-Release-Files)
 
 # Development
 
