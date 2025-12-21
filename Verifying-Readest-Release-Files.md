@@ -34,7 +34,7 @@ scoop install minisign
 ```
 
 **Windows (manual):**
-Download from [[minisign releases](https://github.com/jedisct1/minisign/releases)](https://github.com/jedisct1/minisign/releases)
+Download from [minisign releases](https://github.com/jedisct1/minisign/releases)
 
 ### rsign (Alternative)
 
@@ -53,7 +53,7 @@ For each release, download both:
 - The installer package (e.g., `Readest_0.9.96_x64-setup.exe`)
 - The corresponding signature file (e.g., `Readest_0.9.96_x64-setup.exe.sig`)
 
-Both files are available on the [[Releases page](https://github.com/readest/readest/releases)](https://github.com/readest/readest/releases).
+Both files are available on the [Releases page](https://github.com/readest/readest/releases).
 
 ### 2. Get the Public Key
 
@@ -69,7 +69,7 @@ RWRRs1SOFlsNvjDiaLOW+DZDWeNG462IqhW43Ttr/qcg5lCWKLa3Tu/k
 
 **Option B: Extract from source**
 
-1. View the base64-encoded public key in [[tauri.conf.json](https://github.com/readest/readest/blob/main/apps/readest-app/src-tauri/tauri.conf.json#L167)](https://github.com/readest/readest/blob/main/apps/readest-app/src-tauri/tauri.conf.json#L167)
+1. View the base64-encoded public key in [tauri.conf.json](https://github.com/readest/readest/blob/main/apps/readest-app/src-tauri/tauri.conf.json#L167)
 2. Decode it:
 ```bash
 echo "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEJFMEQ1QjE2OEU1NEIzNTEKUldSUnMxU09GbHNOdmpEaWFMT1crRFpEV2VORzQ2MklxaFc0M1R0ci9xY2c1bENXS0xhM1R1L2sK" | base64 -d > readest.pub
@@ -228,8 +228,8 @@ The `.sig` file is base64-encoded for:
 ## Questions?
 
 If you encounter issues with verification or have questions about file security, please:
-- Check our [[GitHub Discussions](https://github.com/readest/readest/discussions)](https://github.com/readest/readest/discussions)
-- Open an [[Issue](https://github.com/readest/readest/issues)](https://github.com/readest/readest/issues)
+- Check our [GitHub Discussions](https://github.com/readest/readest/discussions)
+- Open an [Issue](https://github.com/readest/readest/issues)
 - Contact us through our official channels
 
 ---
