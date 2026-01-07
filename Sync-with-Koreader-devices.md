@@ -72,7 +72,7 @@ If you are using a different implementation, please ensure it follows the same A
 * Readest (version 0.9.92 or newer)
 * KOReader (recommended: latest stable release, version 2025.08 or newer)
 * Readest Sync KOReader Plugin installed on KOReader
-* Download: [Readest Sync KOReader Plugin](https://github.com/readest/readest/releases/download/v0.9.92/Readest-0.9.92-1.koplugin.zip)
+* Download: [Readest Sync KOReader Plugin](https://github.com/readest/readest/releases/download/v0.9.96/Readest-0.9.96-1.koplugin.zip)
 
 ### Step 1 — Sign in everywhere
 1. Readest: Sign in with your Readest account.
