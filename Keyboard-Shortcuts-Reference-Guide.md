@@ -9,7 +9,7 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 - **Toggle Notebook**: <kbd>n</kbd>
 - **Toggle Search Bar**: <kbd>Ctrl+f</kbd> / <kbd>Cmd+f</kbd>
 - **Toggle Bookmark**: <kbd>Ctrl+d</kbd> / <kbd>Cmd+d</kbd>
-– **Toggle Command Palette**: <kbd>Ctrl+Shift+p</kbd> / <kbd>Cmd+Shift+p</kbd>
+- **Toggle Command Palette**: <kbd>Ctrl+Shift+p</kbd> / <kbd>Cmd+Shift+p</kbd>
 
 ### Annotation Tools
 - **Copy Selection**: <kbd>Ctrl+c</kbd> / <kbd>Cmd+c</kbd>
