@@ -102,6 +102,7 @@ If you are using a different implementation, please ensure it follows the same A
 * Update to the latest Readest and the latest koplugin.
 
 ### Progress doesn’t match after syncing.
+* The Readest Sync Server currently does not support backward syncing. If a device has already synced to a later position, it will not move back to an earlier one unless the progress on Readest Sync Server is overridden with an earlier progress.
 * Try Pull on the device that’s behind, then Push from the device with the latest progress.
 * Confirm you’re using the same book/file (file content/size differences can prevent matching).
 
