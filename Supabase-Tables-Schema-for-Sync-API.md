@@ -16,6 +16,7 @@ create table public.books (
   deleted_at timestamp with time zone null,
   uploaded_at timestamp with time zone null,
   progress integer[] null,
+  reading_status text null,
   group_id text null,
   group_name text null,
   metadata json null,
