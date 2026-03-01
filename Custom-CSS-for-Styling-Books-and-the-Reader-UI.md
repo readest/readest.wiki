@@ -149,6 +149,34 @@ body::before {
 
 This overlays a paper texture background on top of the entire page to create a subtle, textured reading surface, while letting your existing content show through.
 
+---
+
+### 8. Customize the "Pages Left in Chapter" Label
+
+Readest can display a "pages left in chapter" count at the bottom of the screen. You can replace the label text using the `.pages-left-number` and `.pages-left-label` selectors in the **Custom Reader UI CSS** area.
+
+#### Number comes first (e.g. "8 pages left in chapter")
+```css
+.pages-left-label { display: none; }
+.pages-left-number::after { content: ' whatever you want after the number'; }
+```
+
+#### Label wraps around the number (e.g. Japanese "章に8ページ残り")
+```css
+.pages-left-label { display: none; }
+.pages-left-number::before { content: 'whatever you want before the number '; }
+.pages-left-number::after { content: ' whatever you want after the number'; }
+```
+
+#### Handling singular vs. plural
+
+Some languages distinguish between singular and plural (e.g. "1 page left in chapter" vs. "8 pages left in chapter"). You can target specific counts using the `aria-label` attribute. For instance, `aria-label*="<0>1</0>"` matches when there is exactly 1 page remaining, and `aria-label*="<0>5</0>"` when there are 5:
+```css
+.pages-left-label { display: none; }
+.pages-left-number::after { content: ' screens left in chapter'; }
+.progressinfo[aria-label*="<0>1</0>"] .pages-left-number::after { content: ' screen left in chapter'; }
+```
+This allows you to enforce singular and plural forms independently.
 
 ## Tips for Writing CSS
 
