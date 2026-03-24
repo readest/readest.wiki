@@ -1,4 +1,4 @@
-# Sync with Koreader devices with Readest 0.9.92+
+# Sync with Koreader devices with Readest 0.10.1+
 
 This page explains the two ways to keep Readest and KOReader in sync, what each method supports, and how to set them up step‑by‑step.
 
@@ -6,8 +6,9 @@ This page explains the two ways to keep Readest and KOReader in sync, what each 
 
 
 ## What syncs today
-* Reading progress ✅ (supported by both methods)
-* Notes & files ⏳ planned (via Option 2 in future updates)
+* Reading progress (supported by Option 1)
+* Reading progress, bookmarks, highlights and notes ✅ (supported by Option 2)
+* Files ⏳ planned (via Option 2 in future updates)
 
 ***
 
@@ -29,7 +30,7 @@ Tip: You can enable both options at the same time—they don’t conflict.
 ## Option 1: Readest ↔ KOReader Sync Server (progress only)
 
 ### Prerequisites
-* Readest 0.9.92+
+* Readest 0.10.1+
 * A KOReader Sync Server account
 
 
@@ -69,7 +70,7 @@ If you are using a different implementation, please ensure it follows the same A
 ## Option 2: KOReader ↔ Readest Sync Server (progress now; notes/files later)
 
 ### Prerequisites
-* Readest (version 0.9.92 or newer)
+* Readest (version 0.10.1 or newer)
 * KOReader (recommended: latest stable release, version 2025.08 or newer)
 * Readest Sync KOReader Plugin installed on KOReader
 * Download: [Readest Sync KOReader Plugin](https://github.com/readest/readest/releases/download/v0.9.96/Readest-0.9.96-1.koplugin.zip)
@@ -123,4 +124,4 @@ If you are using a different implementation, please ensure it follows the same A
 * No. You can keep both enabled.
 
 ### Q: What versions are required?
-Readest 0.9.92+ and the Readest Sync KOReader Plugin v0.9.92 (or newer) for Option 2.
+Readest 0.10.1+ and the Readest Sync KOReader Plugin v0.10.1 (or newer) for Option 2.
