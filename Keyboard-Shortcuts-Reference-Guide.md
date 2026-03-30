@@ -11,7 +11,7 @@ This document provides a comprehensive list of keyboard shortcuts available in t
 | Search in Book | <kbd>Ctrl+F</kbd> / <kbd>Cmd+F</kbd> |
 | Toggle Scroll Mode | <kbd>Shift+J</kbd> |
 | Toggle Select Mode | <kbd>Shift+S</kbd> |
-| Toggle Bookmark | <kbd>Ctrl+D</kbd> / <kbd>Cmd+D</kbd> |
+| Toggle Bookmark | <kbd>Ctrl+B</kbd> / <kbd>Cmd+B</kbd> |
 | Toggle Paragraph Mode | <kbd>Shift+P</kbd> |
 | Open Settings | <kbd>Shift+F</kbd> / <kbd>Ctrl+,</kbd> / <kbd>Cmd+,</kbd> |
 | Open Command Palette | <kbd>Ctrl+Shift+P</kbd> / <kbd>Cmd+Shift+P</kbd> |
