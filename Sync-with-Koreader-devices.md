@@ -1,4 +1,4 @@
-# Sync with Koreader devices with Readest 0.10.1+
+# Sync with Koreader devices with Readest 0.11.0+
 
 This page explains the two ways to keep Readest and KOReader in sync, what each method supports, and how to set them up step‑by‑step.
 
@@ -7,8 +7,7 @@ This page explains the two ways to keep Readest and KOReader in sync, what each 
 
 ## What syncs today
 * Reading progress (supported by Option 1)
-* Reading progress, bookmarks, highlights and notes ✅ (supported by Option 2)
-* Files ⏳ planned (via Option 2 in future updates)
+* Reading progress, bookmarks, highlights, notes, and **book files** ✅ (supported by Option 2)
 
 ***
 
@@ -18,9 +17,9 @@ This page explains the two ways to keep Readest and KOReader in sync, what each 
   * Simplest setup
   * No extra plugins needed
   * Uses KOReader’s official Sync Server
-* Option 2 — KOReader ↔ Readest Sync Server (progress now; notes/files later)
-  * Requires installing the Readest Sync KOReader plugin
-  * Best for users who want more than progress sync going forward
+* Option 2 — KOReader ↔ Readest Sync Server (progress, notes, and book files)
+  * Requires installing the Readest KOReader plugin
+  * Best for users who want their full library — files, progress, and annotations — to follow them across devices
 
 Tip: You can enable both options at the same time—they don’t conflict.
 
@@ -67,25 +66,40 @@ If you are using a different implementation, please ensure it follows the same A
 ***
 
 
-## Option 2: KOReader ↔ Readest Sync Server (progress now; notes/files later)
+## Option 2: KOReader ↔ Readest Sync Server (progress, notes, and book files)
 
 ### Prerequisites
-* Readest (version 0.10.1 or newer)
+* Readest 0.11.0 or newer (book-file sync requires the 0.11 release)
 * KOReader (recommended: latest stable release, version 2025.08 or newer)
-* Readest Sync KOReader Plugin installed on KOReader
-* Download: [Readest Sync KOReader Plugin (koplugin)](https://github.com/readest/readest/releases/)
+* Readest KOReader Plugin installed on KOReader
+* Download: [Readest KOReader Plugin (koplugin)](https://github.com/readest/readest/releases/)
 
 ### Step 1 — Sign in everywhere
 1. Readest: Sign in with your Readest account.
 2. KOReader: Install the Readest KOReader plugin, then sign in with the same Readest account.
 
+> Using a Google / Apple / social login? The plugin signs in with **email + password**, so set a password first in **Readest → Main Menu → Account** and use that pair on the KOReader side.
+
 ### Step 2 — Run a manual sync from KOReader
-1. On KOReader, open Readest Sync (from the tools menu).
-2. Trigger Push or Pull to verify the connection.
-3. Once confirmed, you can toggle Auto Sync.
+1. On KOReader, open **Tools → Readest**.
+2. Trigger **Push books now** or **Pull books now** to confirm book-file sync works, then **Push/Pull reading progress now** and **Push/Pull annotations now** for an open book.
+3. Once confirmed, toggle **Auto sync** to keep everything in step in the background.
 
 <img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/bc82fc55-5e73-422d-bf59-54bcfcc3bec8" />
 <img width="280" height="400" alt="Image" src="https://github.com/user-attachments/assets/fcb823fe-3665-481a-a65e-3fbddcade0e1" />
+
+### What the KOReader plugin menu does
+
+Open **Tools → Readest** on KOReader. Once signed in, the menu exposes:
+
+* **Readest library** — browse your full Readest library (cloud + local) from inside KOReader. Cloud-only books download on tap; books already on disk are deduped via the same content hash Readest uses everywhere else.
+* **Push books now** / **Pull books now** — manual book-file sync between this device and Readest cloud.
+* **Push / Pull reading progress now** — per-book progress sync (requires a book to be open).
+* **Push / Pull annotations now** and **Full sync all annotations** — bookmarks, highlights, and notes for the current book.
+* **Sync info** — diagnostic dialog showing the book’s fingerprint, identifiers, and last-sync timestamp. Handy when reporting sync issues.
+* **Auto sync** — toggle to run progress/annotation sync automatically when a book is opened or closed.
+
+From the KOReader FileManager, long-press any book and pick **Add to Readest** to upload a single file to your Readest cloud without enabling full-library sync.
 
 
 ***
@@ -101,11 +115,17 @@ If you are using a different implementation, please ensure it follows the same A
 * Ensure the Readest KOReader Plugin is installed and you’re signed into the same Readest account on both devices.
 * Verify time and timezone are correct on both devices (large clock drift can cause token or TLS issues).
 * Update to the latest Readest and the latest koplugin.
+* If you signed up with Google / Apple / a social provider, set a password in **Readest → Main Menu → Account** first — the plugin uses email + password.
 
 ### Progress doesn’t match after syncing.
 * The Readest Sync Server currently does not support backward syncing. If a device has already synced to a later position, it will not move back to an earlier one unless the progress on Readest Sync Server is overridden with an earlier progress.
 * Try Pull on the device that’s behind, then Push from the device with the latest progress.
 * Confirm you’re using the same book/file (file content/size differences can prevent matching).
+
+### Books aren’t showing up after Pull books now.
+* Open **Tools → Readest → Sync info** for the current book to see what fingerprint KOReader is reporting and when the last sync ran.
+* Books need to exist in your Readest cloud first — upload from Readest on web/desktop/mobile, or long-press a local file in KOReader’s FileManager and pick **Add to Readest**.
+* Cloud-only books appear inside **Readest library** with a download icon; tap to download.
 
 ### Can I enable auto sync right away?
 * We recommend performing one manual Push/Pull first to confirm everything works, then enabling Auto Sync.
@@ -118,10 +138,11 @@ If you are using a different implementation, please ensure it follows the same A
 
 ### Q: Which option should I pick?
 * If you only need progress, choose Option 1 (simplest; no plugin).
-* If you want progress now and notes/files later, choose Option 2.
+* If you want progress, notes, **and book files** across devices, choose Option 2.
 
 ### Q: Do these options conflict?
 * No. You can keep both enabled.
 
 ### Q: What versions are required?
-Readest 0.10.1+ and the Readest Sync KOReader Plugin v0.10.1 (or newer) for Option 2.
+* Option 1: Readest 0.10.1+.
+* Option 2: Readest 0.11.0+ and a matching Readest KOReader Plugin (v0.11.0 or newer) for book-file sync.
