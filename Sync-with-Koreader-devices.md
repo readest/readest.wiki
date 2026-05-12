@@ -33,8 +33,8 @@ Tip: You can enable both options at the same time—they don’t conflict.
 * A KOReader Sync Server account
 
 
-### Step 1 — Connect from Readest
-1. In Readest, open the book you want to sync → go to the Book Menu in the Table of Contents → KOReader Sync.
+### Step 1 — Connect from Readest 
+1. In Readest, open the hamburger menu (&#x2630;) &rarr; Settings  &rarr; integrations &rarr; KOReader Sync 
 2. Enter the same KOReader Sync Server URL and credentials you use on your KOReader device.
 3. Click the Connect button and confirm KOReader Sync Settings shows “Sync Server Connected”.
 4. Select 'Checksum Method'/'Document Matching Method' to 'File Content'.
