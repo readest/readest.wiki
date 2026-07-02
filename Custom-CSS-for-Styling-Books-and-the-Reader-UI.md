@@ -151,7 +151,54 @@ This overlays a paper texture background on top of the entire page to create a s
 
 ---
 
-### 8. Customize the "Pages Left in Chapter" Label
+### 8. Style Full-Text Translation Text
+
+When full-text (bilingual) translation is enabled, Readest inserts the translated text **directly into the book content**, right after each original paragraph. Because it lives inside the book, you can style it from the **Custom Content Style** area using these classes:
+
+- `.translation-source` — the original paragraph. It stays in place; its text is hidden when *Show original text* is turned off.
+- `.translation-target` — wraps the translated text. This class is present on every wrapper level, so it is best for **inherited** properties such as `color`, `font-style`, or `opacity`.
+- `.translation-target-block` — the block that holds the translation. Best for **box** properties such as `margin`, `padding`, `border`, or `background`.
+- `.target-inner` — the innermost element holding the translated string. Best for `font-family` and `font-size`, since it is a single element.
+
+The translation wrapper also carries `lang` and `dir` attributes taken from the target language, so you can target a script direction with `.translation-target[dir="rtl"]`.
+
+#### Give translated text its own color and style
+```css
+.translation-target {
+  color: #4a6da7 !important;
+  font-style: italic;
+}
+```
+
+#### Use a different font and size for the translation
+```css
+.target-inner {
+  font-family: 'Georgia', serif !important;
+  font-size: 0.95em !important;
+}
+```
+
+#### Dim the original text for bilingual reading
+```css
+.translation-source {
+  opacity: 0.6;
+}
+```
+
+#### Add an indented separator before each translation
+```css
+.translation-target-block {
+  margin-top: 0.4em !important;
+  padding-inline-start: 0.75em;
+  border-inline-start: 3px solid #d0d0d0;
+}
+```
+
+These styles only take effect while translation is active, and they update automatically as new paragraphs are translated. Use the logical `padding-inline-start` / `border-inline-start` properties (rather than `left`) so the layout stays correct for right-to-left target languages.
+
+---
+
+### 9. Customize the "Pages Left in Chapter" Label
 
 Readest can display a "pages left in chapter" count at the bottom of the screen. You can replace the label text using the `.pages-left-number` and `.pages-left-label` selectors in the **Custom Reader UI CSS** area.
 
