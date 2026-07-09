@@ -225,6 +225,37 @@ Some languages distinguish between singular and plural (e.g. "1 page left in cha
 ```
 This allows you to enforce singular and plural forms independently.
 
+---
+
+### 10. Customize the Section Info and Progress Info Fonts
+
+Readest shows two small text widgets in the page margins:
+
+- `.sectioninfo` — the chapter/section title along the **top** margin of the page.
+- `.progressinfo` — the footer along the **bottom** margin that shows reading progress (percentage or page numbers), remaining time/pages, the clock, and the battery status.
+
+Both live in the reader interface (outside the book iframe), so style them from the **Custom Reader UI CSS** area. Because `font-family`, `font-size`, and `font-weight` are inherited, setting them on these containers cascades to all the text inside.
+
+```css
+.sectioninfo {
+  font-family: serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.progressinfo {
+  font-family: monospace;
+  font-size: 16px;
+  font-weight: 400;
+}
+```
+
+This gives the section title a bold serif font and renders the progress footer in a lighter monospace font. Adjust the values to taste — `font-family` accepts any installed or custom font, `font-size` any CSS length, and `font-weight` values from `100` (thin) to `900` (black).
+
+If a rule doesn't take effect, add `!important` (e.g. `font-size: 18px !important;`) to override the app's built-in styles.
+
+---
+
 ## Tips for Writing CSS
 
 - **Test Incrementally**: Apply changes one at a time to see the effects.
